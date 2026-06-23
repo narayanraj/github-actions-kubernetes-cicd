@@ -1,0 +1,21 @@
+replicaCount: 2
+
+image:
+  repository: demo-app
+  tag: latest
+
+service:
+  port: 80
+
+ingress:
+  enabled: true
+
+resources:
+
+  requests:
+    cpu: 100m
+    memory: 128Mi
+
+  limits:
+    cpu: 500m
+    memory: 512Mi
